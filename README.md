@@ -3,7 +3,7 @@
 Dépôt : [`drbecavin/Exam-M2-UE10`](https://github.com/drbecavin/Exam-M2-UE10)
 
 Site JupyterLite : Python s'exécute dans le navigateur, sans serveur.
-Bibliothèques : numpy, pandas, matplotlib, biopython et networkx (préchargées), seaborn (embarqué dans le site, installé par `%pip install seaborn`, sans accès à PyPI).
+Bibliothèques : numpy, pandas, matplotlib, biopython et networkx (préchargées), seaborn (embarqué dans le site et préchargé lui aussi, sans accès à PyPI).
 
 **Adresse une fois publié :** `https://drbecavin.github.io/Exam-M2-UE10/lab/index.html`
 
