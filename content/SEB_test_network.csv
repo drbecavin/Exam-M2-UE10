@@ -1,0 +1,5 @@
+source,target,interaction
+ATM,TP53,up-regulates
+TP53,MDM2,up-regulates
+MDM2,TP53,down-regulates
+TP53,CDKN1A,up-regulates
